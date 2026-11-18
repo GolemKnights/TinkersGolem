@@ -1,12 +1,12 @@
 package golemknights.tinkersgolem.content.entity;
 
 import dev.xkmc.modulargolems.content.client.overlay.GolemStatusOverlay;
-import dev.xkmc.modulargolems.content.core.GolemOverlayControl;
+import dev.xkmc.modulargolems.content.entity.common.SweepGolemOverlayControl;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.world.entity.EquipmentSlot;
 
-public class SlimeOverlayControl extends GolemOverlayControl<SlimeGolemEntity> {
+public class SlimeOverlayControl extends SweepGolemOverlayControl<SlimeGolemEntity> {
 
 	public SlimeOverlayControl(SlimeGolemEntity golem) {
 		super(golem);
