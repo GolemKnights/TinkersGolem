@@ -16,6 +16,7 @@
   "golem_part.slime_golem.core": "Core: %s",
   "golem_part.slime_golem.shell": "Shell: %s",
   "golem_type.tinkers_golem.slime_golem": "Slime Golem",
+  "golem_type.tinkers_golem.slime_golem.named": "Slime Golem",
   "gui.tinkers_golem.metal_golem_armor": "Metal Golem Armor",
   "gui.tinkers_golem.metal_golem_armor.description": "Metal golem armor is a defensive armor for metal golems.",
   "item.tinkers_golem.bleeding": "Bleeding",

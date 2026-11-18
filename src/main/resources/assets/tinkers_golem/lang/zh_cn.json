@@ -22,6 +22,7 @@
   "golem_part.slime_golem.core": "核心: %s",
   "golem_part.slime_golem.shell": "外壳: %s",
   "golem_type.tinkers_golem.slime_golem": "史莱姆傀儡",
+  "golem_type.tinkers_golem.slime_golem.named": "史莱姆傀儡",
   "gui.tinkers_golem.metal_golem_armor": "大型金属傀儡盔甲",
   "gui.tinkers_golem.metal_golem_armor.description": "大型金属傀儡盔甲是一种大型傀儡可以穿戴的盔甲。",
   "item.tinkers_golem.bleeding": "药水升级：流血",

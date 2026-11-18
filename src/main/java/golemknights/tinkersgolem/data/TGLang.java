@@ -71,6 +71,7 @@ public enum TGLang {
 		pvd.add("golem_material." + TConstruct.MOD_ID + ".cinderslime", "Cinderslime");
 		pvd.add("golem_material." + TConstruct.MOD_ID + ".queens_slime", "Queen's Slime");
 		pvd.add("golem_material." + TConstruct.MOD_ID + ".knightslime", "Knightslime");
+		pvd.add("golem_type." + TinkersGolem.MODID + ".slime_golem.named", "Slime Golem");
 		pvd.add("pattern." + TinkersGolem.MODID + ".metal_golem_plating", "Metal Golem Plating");
 		pvd.add("pattern." + TinkersGolem.MODID + ".helmet_metal_golem_plating", "Metal Golem Helmet Plating");
 		pvd.add("pattern." + TinkersGolem.MODID + ".chestplate_metal_golem_plating", "Metal Golem Chestplate Plating");
